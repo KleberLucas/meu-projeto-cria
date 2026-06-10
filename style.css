@@ -1,0 +1,105 @@
+body{
+    font-family: 'Arial', sans-serif;
+    background-color: #e1cbc9;
+    color: #303841;
+    margin: 0;
+    padding: 0;
+}
+
+.logo {
+    width: 100px;
+    /* ^ Vamos colocar um espaço vazio à esquerda! */
+    /* ^ Para que ela fique mais a direita */
+    margin-left: 80px;
+}
+header{
+    background-color: #aa1e1e;
+    /* ^ Position Fixed - MANTÉM ELA FIXA mesmo que role*/
+    position: fixed;
+    /* ^ Usando o position fixed temos acesso a propriedades exclusivas: */
+    /* * Por ter ativado o fixed eu posso colocar a distancia dele perante os cantos da tela */
+    /* * top: 0 diz que ele é 0px longe do topo da pagina
+    * isso quer dizer que é colado ao topo */
+    /* * left: 0 - 0 de distancia para o canto esquerdo */
+    top: 0px;
+    left: 0px;
+    /* ^ Largura 100% para ocupar toda a pagina em horizontal */
+    width: 100%;   
+}
+
+nav{
+    display: inline;
+}
+/* ^ O <ul> com a classe .menu */
+.menu{
+    /* ^ Tirando pontinhos da Lista */
+    list-style-type: none;
+    /* ^ Fazer com que a lista em si se torne 'inline' */
+    /* ^ Aceita ficar ao lado da imagem */
+    display: inline;
+    /* * Posição à vontade */
+    position: absolute;
+    right: 150px;
+    top: 25px;
+}
+/* ^ Seleção de hierarquia */
+/* * Estamos editando os <li> dentro de .menu */
+.menu li{
+    display: inline;
+    font-size: 24px;
+    margin-right: 20px;
+}
+/* * Editando os <a> dentro de <li> dentro de .menu */
+.menu li a{
+    color: #8f91f3;
+    text-decoration: none;
+    /* * A transição sempre é colocado no original (Sem ser o hover) */
+    transition: all 0.4s;
+}
+/* * Como o <a> ficará ao passar o mouse em cima */
+.menu li a:hover{
+    color: yellow;
+    font-size: 26px;
+}
+
+/* ^ DEIXANDO O LINK DA PAGINA ATUAL ÚNICA */
+/* ^ SELEÇÃO DE ID: USAMOS # */
+#atual{
+    text-decoration: underline;
+    color:lightblue;
+}
+
+img.banner{
+    width: 100%;
+    height: 500px;
+    margin-top: 100px;
+}
+/* ^ 28/05/2026 */
+
+.servicos {
+    background-color: white;
+    border-radius: 20px;
+    /* ^ Não vai usar toda a largura da tela, apenas 80% */
+    width: 80%;
+    margin: auto; /* * centraliza o <div>*/
+    /* ^ Espaço vazio entre ele e o banner */
+    margin-top: 30px;
+    /* ^ Espaço interno ou "gordurinha" */
+    /* ^ Ele faz também com que o conteúdo (Os cards dentro) comecem mais longe da borda/parede */
+    padding: 40px;
+    /* ^ Organiza seus filhos em caixas flexíveis */
+    /* ^ Seus filhos são os <div class="card"> */
+    display: flex;
+}
+/* ^ os três <div> que tem a classe .card */
+.card{
+    border: 2px solid black;
+    border-radius: 10px;
+    /* ^ Sombra na caixa (diferente de sombra no texto) */
+    box-shadow: 2px 2px 20px black;
+    padding: 20px;
+    text-align: center;
+    /* ^ Cor do texto */
+    color: #2c2e98;
+    flex: 1;
+}
